@@ -6,4 +6,5 @@ Keerthi Naik|Rossana Heights Appartment,Karwar|Drawing and Baking|
 Preetham|Kumarswami Layout,Banglore|PLaying Games|
 
 
+![](https://github.com/Sujalshah1710/Sujal-Shah/blob/main/sujal_Photo.jpeg?raw=true)
  
