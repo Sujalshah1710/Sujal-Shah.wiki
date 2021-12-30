@@ -8,5 +8,7 @@ Preetham|Kumarswami Layout,Banglore|PLaying Games|
 
 ![](https://github.com/Sujalshah1710/Sujal-Shah/blob/main/sujal_Photo.jpeg?raw=true)
 ![](https://github.com/Sujalshah1710/Sujal-Shah/blob/main/IMG-20211230-WA0004.jpg?raw=true)
+![](https://github.com/Sujalshah1710/Sujal-Shah/blob/main/IMG-20211230-WA0003.jpg?raw=true)
+
 
  
